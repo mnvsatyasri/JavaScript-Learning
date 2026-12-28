@@ -22,4 +22,4 @@ A beginner-friendly project demonstrating basic JavaScript interactions using HT
 - CSS for styling
 - JavaScript for button interactions
   
-<img width="300" height="130" alt="image" src="https://github.com/user-attachments/assets/0a263ccd-a397-4b02-977f-cfe3829ebe65" />
+<img width="450" height="230" alt="image" src="https://github.com/user-attachments/assets/0a263ccd-a397-4b02-977f-cfe3829ebe65" />
