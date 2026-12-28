@@ -29,4 +29,4 @@ A beginner-friendly project demonstrating basic JavaScript interactions using HT
 - Handling button click events
 - Adding JavaScript directly to HTML elements
   
-<img width="566" height="370" alt="image" src="https://github.com/user-attachments/assets/0a263ccd-a397-4b02-977f-cfe3829ebe65" />
+<img width="500" height="330" alt="image" src="https://github.com/user-attachments/assets/0a263ccd-a397-4b02-977f-cfe3829ebe65" />
