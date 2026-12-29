@@ -1,6 +1,6 @@
 # JavaScript Learning Journey 🚀
 
-### Project: Interactive Shopping Buttons (HTML + CSS + JavaScript)
+### Project: Interactive Shopping Buttons (HTML + CSS + JavaScript)  File: 4j.html
 
 A beginner-friendly project demonstrating basic JavaScript interactions using HTML and CSS.
 
@@ -24,7 +24,7 @@ A beginner-friendly project demonstrating basic JavaScript interactions using HT
   
 <img width="450" height="230" alt="image" src="https://github.com/user-attachments/assets/0a263ccd-a397-4b02-977f-cfe3829ebe65" />
 
-### PROJECT - Simple Calculator (HTML + JavaScript)
+### PROJECT - Simple Calculator (HTML + JavaScript) File: 5r.html
 
 #### Algorithm
 1. Create an HTML file named `calculator.html`.
