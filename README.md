@@ -54,7 +54,7 @@ A beginner-friendly project demonstrating basic JavaScript interactions using HT
 
 <img width="185" height="245" alt="image" src="https://github.com/user-attachments/assets/fe0939c7-f261-4582-9647-47646314aef5" />
 
-### PROJECT - Coin Flip Game (HTML + JavaScript)
+### PROJECT - Coin Flip Game (HTML + JavaScript) File: 6f-6j.html
 
 #### Algorithm
 
@@ -79,7 +79,8 @@ A beginner-friendly project demonstrating basic JavaScript interactions using HT
 - HTML for basic structure.
 - JavaScript for random number generation and game logic.
 
-<img width="136" height="110" alt="image" src="https://github.com/user-attachments/assets/703364ed-20a7-4c99-bb18-81637cf2f540" /> <img width="86" height="35" alt="Screenshot 2026-12-30 232839" src="https://github.com/user-attachments/assets/aadab918-4e13-4d0a-b210-a15c4b3444e3" />
+<img width="136" height="110" alt="image" src="https://github.com/user-attachments/assets/703364ed-20a7-4c99-bb18-81637cf2f540" /> <img width="136" height="110" alt="image" src="https://github.com/user-attachments/assets/43e99451-53f5-4cce-bc18-9b8eee3fe4d5" />
+
 
 
 
